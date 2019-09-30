@@ -1,1 +1,1 @@
-Welcome to the finds wiki!
+[Daily Scrumについて](https://github.com/ICT-FUNney/finds/wiki/Daily-Scrum)
