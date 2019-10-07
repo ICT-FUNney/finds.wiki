@@ -1,0 +1,1 @@
+developブランチをmasterからはやす．developからfeature/username/issueNo.
