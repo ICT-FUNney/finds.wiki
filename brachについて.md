@@ -2,9 +2,7 @@ developブランチをmasterからはやす．developからfeature/username/issu
 #### Branch
 **master**：リリース可能なもの  
 **develop**：開発の主軸となるブランチ  
-複数人がdevelopを行うときは**開発者/develop/開発部分**としてください。  
-**feature**：機能追加及び機能修正を行うブランチ  
-複数人がfeatureを行うときは**開発者/feature/開発機能**としてください。  
+複数人がdevelopを行うときは**開発者/feature/#issueNo**としてください。  
 ### Pull Request/Push/Commit
 グループでルールを定めたら記述してください。  
 ### commitメッセージ
