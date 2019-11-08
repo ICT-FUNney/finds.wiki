@@ -148,8 +148,8 @@ null
 * これからやること  AfterPaymentPageの作成とcssの調整
 * 困っていることなど  特になし
 #### 木村
-* やったこと<br> cssの変更(MyDocumentList)
-* これからやること<br>　cssの細かい調整
+* やったこと<br>cssの変更(MyDocumentList)
+* これからやること<br>cssの細かい調整
 * 困っていることなど<br>特になし
 # 4th期間
 ## 開催日
