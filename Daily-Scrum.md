@@ -141,8 +141,11 @@ null
 null  
 #### 工藤
 * やったこと  
+null
 * これからやること  
+来週の月曜日にタスクを決めてから取り組みます。
 * 困っていることなど  
+null
 #### 森川
 * やったこと  ちょっとcssいじった(具体的にはDocumentDetailPageのレビューのところ)
 * これからやること  AfterPaymentPageの作成とcssの調整
