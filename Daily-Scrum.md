@@ -191,9 +191,14 @@ null
 * これからやること  タスク待ち
 * 困っていることなど  NullPointerException
 #### 木村
-* やったこと<br> 
-* これからやること<br> 
+* やったこと <br>
+・AppBarからHomeとmyPageに遷移機能を実装した。<br> 
+* これからやること<br>
+・SearchResultPageの実装<br>
+・DocumentShowPage<br>
+・各ページの遷移機能の実装<br> 
 * 困っていることなど<br>
+・react-pdfを使用時にpdfの出力がうまくいかない<br>
 # 4th期間
 ## 開催日
 ## 報告内容
